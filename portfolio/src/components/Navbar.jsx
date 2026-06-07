@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { FaBars } from "react-icons/fa6";
 
+
 export default function Navbar() {
   const [open, setOpen] = useState(false)
 
@@ -18,10 +19,12 @@ export default function Navbar() {
   return (
     <nav className="bg-white shadow sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <NavLink to="/">
         <div className="flex items-center">
           <span className="text-2xl font-bold bg-linear-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">TM</span>
           <span className="ml-2 text-xl font-semibold text-gray-800 hidden md:block">Tanish Mann</span>
         </div>
+        </NavLink>
 
         <div className="hidden md:flex items-center space-x-6">
           <NavLink to="/" className={desktopLink()}>Home</NavLink>

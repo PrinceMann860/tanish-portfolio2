@@ -1,4 +1,6 @@
 import React from 'react'
+import { FaFacebook, FaInstagram, FaWhatsapp } from 'react-icons/fa'
+import { Link } from 'react-router-dom'
 
 export default function Footer() {
   return (
@@ -13,10 +15,11 @@ export default function Footer() {
                 <div>
                     <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
                     <ul className="space-y-2">
-                        <li><a href="index.html" className="text-gray-400 hover:text-white transition">Home</a></li>
-                        <li><a href="portfolio.html" className="text-gray-400 hover:text-white transition">Portfolio</a></li>
-                        <li><a href="about.html" className="text-gray-400 hover:text-white transition">About</a></li>
-                        <li><a href="resume.html" className="text-gray-400 hover:text-white transition">Resume</a></li>
+                        <li><Link to="/" className="text-gray-400 hover:text-white transition">Home</Link></li>
+                        <li><Link to="/portfolio" className="text-gray-400 hover:text-white transition">Portfolio</Link></li>
+                        <li><Link to="/about" className="text-gray-400 hover:text-white transition">About</Link></li>
+                        <li><Link to="/resume" className="text-gray-400 hover:text-white transition">Resume</Link></li>
+                        
                     </ul>
                 </div>
                 <div>
@@ -35,9 +38,9 @@ export default function Footer() {
                 <div>
                     <h4 className="text-lg font-semibold mb-4">Follow Me</h4>
                     <div className="flex space-x-4">
-                        <a href="https://www.facebook.com/" className="text-gray-400 hover:text-indigo-400 text-xl"><i className="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/tanishmann1" className="text-gray-400 hover:text-pink-400 text-xl"><i className="fab fa-instagram"></i></a>
-                        <a href="https://t.ly/ec8NF" className="text-gray-400 hover:text-green-400 text-xl"><i className="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/" ><FaFacebook className="text-gray-400 hover:text-indigo-400 text-xl"/></a>
+                        <a href="https://www.instagram.com/tanishmann1" ><FaInstagram className="text-gray-400 hover:text-pink-400 text-xl"/></a>
+                        <a href="https://t.ly/ec8NF" ><FaWhatsapp className="text-gray-400 hover:text-green-400 text-xl"/></a>
                     </div>
                 </div>
             </div>

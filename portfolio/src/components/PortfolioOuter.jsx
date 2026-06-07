@@ -5,8 +5,10 @@ import {
   FaEnvelope, FaPhoneAlt, FaArrowRight
 } from 'react-icons/fa'
 import { Link } from 'react-router-dom'
+import Premierthumb from '../assets/Premierthumbnail.png'
+import Afterthumb from '../assets/Afterthumbnail.png'
 
-export default function PortfolioPage() {
+export default function PortfolioOuter() {
   const [activeCategory, setActiveCategory] = useState('all')
 
   const projects = [
@@ -18,7 +20,7 @@ export default function PortfolioPage() {
       displayCategory: "PHOTOSHOP",
       categoryColor: "indigo",
       icon: <FaPaintBrush className="text-indigo-500" />,
-      image: "./photoshopimages/book cover-01.jpg",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780754370/banner_27_jan.jpg_pk2uga.jpg",
       link: "/photoshop"
     },
     {
@@ -29,7 +31,7 @@ export default function PortfolioPage() {
       displayCategory: "ILLUSTRATOR",
       categoryColor: "purple",
       icon: <FaPencilRuler className="text-purple-500" />,
-      image: "./illustratorimages/VECTOR ART.jpg",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780756266/product_advertisementt_pipette_ltijhn.jpg",
       link: "/illustrator"
     },
     {
@@ -40,7 +42,7 @@ export default function PortfolioPage() {
       displayCategory: "CORELDRAW",
       categoryColor: "green",
       icon: <FaDrawPolygon className="text-green-500" />,
-      image: "./corelimages/TANISH BRO.jpg",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780758342/TANISH_BRO_ehz4xp.jpg",
       link: "/corel"
     },
     {
@@ -51,7 +53,7 @@ export default function PortfolioPage() {
       displayCategory: "INDESIGN",
       categoryColor: "red",
       icon: <FaBookOpen className="text-red-500" />,
-      image: "./indesignimages/BROCHURE.jpg",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780758791/BROCHURE_cvjhuv.jpg",
       link: "/indesign"
     },
     {
@@ -62,7 +64,7 @@ export default function PortfolioPage() {
       displayCategory: "PREMIERE PRO",
       categoryColor: "yellow",
       icon: <FaFilm className="text-yellow-500" />,
-      image: "./premiervideo/image.png",
+      image: Premierthumb,
       link: "/premier"
     },
     {
@@ -73,7 +75,7 @@ export default function PortfolioPage() {
       displayCategory: "AFTER EFFECTS",
       categoryColor: "indigo",
       icon: <FaMagic className="text-indigo-500" />,
-      image: "./after/burgerimg.png",
+      image: Afterthumb,
       link: "/after"
     },
     {
@@ -84,7 +86,7 @@ export default function PortfolioPage() {
       displayCategory: "3D MODELLING",
       categoryColor: "teal",
       icon: <FaCube className="text-teal-500" />,
-      image: "./3Ds max/interior designing 0001.png",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780762467/interior_design_hwgzlk.png",
       link: "/3d"
     },
     {
@@ -95,7 +97,7 @@ export default function PortfolioPage() {
       displayCategory: "UI/UX",
       categoryColor: "blue",
       icon: <FaWindowRestore className="text-blue-500" />,
-      image: "./web/Screenshot 2024-12-12 113610.png",
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780764435/Screenshot_2024-12-12_113610_piodav.png",
       link: "/Web"
     }
   ]
