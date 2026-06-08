@@ -64,7 +64,7 @@ export default function PortfolioOuter() {
       displayCategory: "PREMIERE PRO",
       categoryColor: "yellow",
       icon: <FaFilm className="text-yellow-500" />,
-      image: Premierthumb,
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780847973/Premierthumbnail-BrjqTnVY_-_Copy_zxx1tz.png",
       link: "/premier"
     },
     {
@@ -75,7 +75,7 @@ export default function PortfolioOuter() {
       displayCategory: "AFTER EFFECTS",
       categoryColor: "indigo",
       icon: <FaMagic className="text-indigo-500" />,
-      image: Afterthumb,
+      image: "https://res.cloudinary.com/dokaevfe0/image/upload/v1780847972/Afterthumbnail-DDJVAhoS_hu8zse.png",
       link: "/after"
     },
     {
