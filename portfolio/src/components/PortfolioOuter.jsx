@@ -5,8 +5,7 @@ import {
   FaEnvelope, FaPhoneAlt, FaArrowRight
 } from 'react-icons/fa'
 import { Link } from 'react-router-dom'
-import Premierthumb from '../assets/Premierthumbnail.png'
-import Afterthumb from '../assets/Afterthumbnail.png'
+
 
 export default function PortfolioOuter() {
   const [activeCategory, setActiveCategory] = useState('all')
