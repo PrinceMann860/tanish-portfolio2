@@ -1,6 +1,6 @@
 import React from 'react'
 import { FaPaintBrush, FaPencilRuler, FaFilm, FaMagic, FaCheckCircle, FaEnvelope, FaPhoneAlt, FaDownload } from 'react-icons/fa'
-import resume from '../assets/Tanishresume.jpg'
+import resume from '../assets/Tanish_Mann_Resume.jpg'
 
 export default function Resume() {
   return (
